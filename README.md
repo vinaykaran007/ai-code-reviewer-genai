@@ -32,7 +32,7 @@ AI-Code-Reviewer/
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-└── .env
+└── .example
 ```
 
 ## ⚙️ Installation and Setup
